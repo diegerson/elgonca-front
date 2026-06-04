@@ -1,0 +1,51 @@
+{
+  "expo": {
+    "name": "El Gonca",
+    "slug": "el-gonca",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "dark",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#1a1a2e"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.elgonca.app",
+      "infoPlist": {
+        "NSCameraUsageDescription": "Necesitamos la cámara para validar tus retos"
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#1a1a2e"
+      },
+      "package": "com.elgonca.app",
+      "permissions": [
+        "CAMERA",
+        "DETECT_SCREEN_CAPTURE"
+      ]
+    },
+    "plugins": [
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "Necesitamos la cámara para validar tus retos"
+        }
+      ],
+      [
+        "expo-notifications",
+        {
+          "color": "#e94560"
+        }
+      ]
+    ]
+  }
+}
